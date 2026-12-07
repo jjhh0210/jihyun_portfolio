@@ -38,6 +38,22 @@ window.addEventListener('resize', measureHeader);
 window.addEventListener('pageshow', measureHeader);
 measureHeader();
 
+function openLinkedPublication(hash) {
+  const publication = document.getElementById(hash.slice(1));
+  if (publication?.matches('.publication-details')) {
+    publication.open = true;
+  }
+}
+
+document.querySelectorAll('a[href^="#paper-"]').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    openLinkedPublication(link.hash);
+  });
+});
+window.addEventListener('hashchange', () => openLinkedPublication(window.location.hash));
+openLinkedPublication(window.location.hash);
+
 const figureDialog = document.querySelector('.figure-dialog');
 const dialogClose = figureDialog.querySelector('.dialog-close');
 
