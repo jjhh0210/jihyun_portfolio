@@ -77,7 +77,7 @@
         <li>
           <h3>Speaker Metadata in Hierarchical Word- and Syllable-Level Prosody Prediction</h3>
           <p class="entry-meta"><time datetime="2026-03">2026.03</time>–<time datetime="2026-05">2026.05</time></p>
-          <p>I studied how speaker metadata affects prosody prediction at the word and syllable levels.</p>
+          <p>I built a hierarchical RoBERTa predictor for word- and syllable-level prosody to test what accent and first-language labels add beyond speaker identity.</p>
           <ul class="publication-list" role="list">
             <li class="publication-row">
               <details class="publication-details" id="paper-prosody">
@@ -87,7 +87,7 @@
                 </summary>
                 <div class="publication-body">
                   <p class="authors">Gaeun Kim, <strong>Jihyun Park</strong>, Sohee Jang, Joon-Hyuk Chang</p>
-                  <p>We evaluated how much accent and native-language information help predict prosody after controlling for speaker identity. I developed word- and syllable-level prosodic features and designed and implemented a hierarchical RoBERTa-based predictor.</p>
+                  <p>I designed the prosodic features at both levels. Across two corpora, metadata added little once the model knew the speaker’s identity.</p>
                   <figure>
                     <a class="figure-link" href="assets/figures/prosody-architecture.svg">
                       <img src="assets/figures/prosody-architecture.svg" width="2072" height="1324" alt="Architecture of the RoBERTa-based prosody predictor and construction of syllable-level representations" loading="lazy">
@@ -106,7 +106,7 @@
         <li>
           <h3>Word-Level Emotion · Emphasis Control in Expressive TTS</h3>
           <p class="entry-meta"><time datetime="2025-11">2025.11</time>–<time datetime="2026-03">2026.03</time></p>
-          <p>I developed a method for continuously adjusting the emotional intensity of individual words in synthesized speech.</p>
+          <p>I developed Emotion Residual Vectors (ERVs) to continuously adjust the emotional intensity of individual words without changing the text.</p>
           <ul class="publication-list" role="list">
             <li class="publication-row">
               <details class="publication-details" id="paper-erv">
@@ -116,7 +116,7 @@
                 </summary>
                 <div class="publication-body">
                   <p class="authors"><strong>Ji-Hyun Park</strong>, Nam-Seok Song, Joon-Hyuk Chang</p>
-                  <p>We derived word-level Emotion Residual Vectors from differences between matched neutral and emotional recordings of the same speaker. At synthesis time, the model predicts these vectors from the text and target emotion, allowing users to adjust the emotional intensity of selected words.</p>
+                  <p>We extracted ERVs from matched neutral and emotional recordings. A RoBERTa predictor estimates them from text and target emotion, and the TTS model uses them as adjustable hidden-state offsets.</p>
                   <figure>
                     <a class="figure-link" href="assets/figures/erv-architecture.svg">
                       <img src="assets/figures/erv-architecture.svg" width="4137" height="1842" alt="Architecture for extracting, predicting, and injecting Emotion Residual Vectors" loading="lazy">
@@ -136,7 +136,7 @@
         <li>
           <h3>Korean Singing Voice Synthesis</h3>
           <p class="entry-meta"><time datetime="2021-03">2021.03</time>–<time datetime="2022-02">2022.02</time></p>
-          <p>In my undergraduate capstone, I explored how to improve BEGAN-based Korean singing voice synthesis.</p>
+          <p>I tested how the reconstruction loss affects audio quality in BEGAN-based Korean singing voice synthesis.</p>
           <ul class="publication-list" role="list">
             <li class="publication-row">
               <details class="publication-details" id="paper-svs">
@@ -146,7 +146,7 @@
                 </summary>
                 <div class="publication-body">
                   <p class="authors">Minae Kim, Somin Kim, <strong>Jihyun Park</strong>, Gabin Heo, Yunjeong Choi</p>
-                  <p>We studied how the weight of the L1 loss in BEGAN-Sing affects synthesized singing. I proposed a change to the loss function and helped train and compare models across settings.</p>
+                  <p>I proposed an L1 loss term and helped train and compare models across loss weights.</p>
                   <figure>
                     <a class="figure-link" href="assets/figures/svs-results.svg">
                       <img src="assets/figures/svs-results.svg" width="1650" height="708" alt="Spectrograms and waveforms of singing synthesized under three training settings" loading="lazy">
