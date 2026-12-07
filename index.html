@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://jjhh0210.github.io/jihyun_portfolio/">
   <title>Ji-Hyun Park</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/styles.css?v=20261207-en">
+  <link rel="stylesheet" href="assets/styles.css?v=20261207-experience">
   <script src="assets/main.js?v=20261207-en" defer></script>
 </head>
 <body>
@@ -60,7 +60,7 @@
     <section class="page-section" id="research" aria-labelledby="research-title">
       <div id="publications" aria-hidden="true"></div>
       <h2 class="section-title" id="research-title">Research Experience</h2>
-      <p class="research-intro">My research has focused on speech synthesis, especially expressive text-to-speech (TTS). I’m interested in diffusion language models for speech generation and in how speech synthesis models can respond to multiple conditions across modalities, such as natural-language instructions, reference speech, and visual context.</p>
+      <p class="research-intro">My research has focused on <strong class="research-focus">speech synthesis</strong>, especially <strong>expressive text-to-speech</strong> (TTS). I’m interested in <strong>diffusion language models</strong> for speech generation and in how speech synthesis models can respond to <strong>multiple conditions across modalities</strong>, such as natural-language instructions, reference speech, and visual context.</p>
 
       <ul class="research-list">
         <li>
@@ -76,7 +76,7 @@
         </li>
 
         <li>
-          <h3>Hierarchical Prosody Prediction</h3>
+          <h3>Speaker Metadata in Hierarchical Word- and Syllable-Level Prosody Prediction</h3>
           <p>I studied how speaker metadata affects prosody prediction at the word and syllable levels.</p>
           <ul class="publication-list" role="list">
             <li class="publication-row">
@@ -104,7 +104,7 @@
         </li>
 
         <li>
-          <h3>Word-Level Emotion Control in Expressive TTS</h3>
+          <h3>Word-Level Emotion · Emphasis Control in Expressive TTS</h3>
           <p>I developed a method for continuously adjusting the emotional intensity of individual words in synthesized speech.</p>
           <ul class="publication-list" role="list">
             <li class="publication-row">
@@ -167,21 +167,27 @@
       <h2 class="section-title" id="other-experiences-title">Other Experiences</h2>
 
       <article class="entry">
-        <p class="entry-meta">Public Data Competition · 2023</p>
-        <h3>Youth Cyberbullying Risk Analysis</h3>
-        <p>I used public survey data to build a model for identifying youth at risk of engaging in cyberbullying. I used statistical analysis and SHAP to identify risk factors and propose prevention measures.</p>
-      </article>
-
-      <article class="entry" id="project-orin">
-        <p class="entry-meta">KT AIVLE School Big Project · 2023</p>
-        <h3>Orin, an AI-Assisted Application Essay Service</h3>
-        <p>I handled backend development and model serving. I separated web request handling from model inference, connected them with FastAPI, and reduced heading generation time for a three-paragraph essay from 18 seconds to 5 seconds.</p>
+        <p class="entry-meta"><time datetime="2023-04">2023.04</time>–<time datetime="2023-05">2023.05</time></p>
+        <h3 lang="ko">2023년 공공데이터 기반 청소년상담복지사업 국민 아이디어 공모전</h3>
+        <ul class="experience-points">
+          <li>Analyzed and modeled public survey data on youth cyberbullying to propose three prevention strategies.</li>
+          <li>Won the <strong>Grand Prize (Minister of Gender Equality and Family Award)</strong>.<span class="award-icon" aria-hidden="true">🏆</span></li>
+        </ul>
       </article>
 
       <article class="entry" id="aivle-school">
-        <p class="entry-meta">January–July 2023</p>
-        <h3>KT AIVLE School</h3>
-        <p>I completed the third cohort’s 840-hour AI Developer Track, which covered building machine learning models and developing and deploying AI services.</p>
+        <p class="entry-meta">Education · <time datetime="2023-01">2023.01</time>–<time datetime="2023-07">2023.07</time></p>
+        <h3>KT AIVLE School · AI Developer Track (3rd Cohort)</h3>
+        <ul class="experience-points">
+          <li>Completed training in data analysis, machine learning, and deep learning.</li>
+          <li id="project-orin">
+            Handled <strong>backend development</strong> for the Big Project, <span lang="ko">오린</span> (Orin), an AI-powered web service for writing, revising, and managing application essays and receiving coaching.
+            <ul>
+              <li>Developed and deployed a FastAPI-based model inference API.</li>
+              <li>Implemented application essay revision logic.</li>
+            </ul>
+          </li>
+        </ul>
       </article>
     </section>
 
@@ -205,12 +211,12 @@
         <h3>Experience</h3>
         <dl class="cv-list">
           <div>
-            <dt><a href="#aivle-school">KT AIVLE School, AI Developer Track</a></dt>
-            <dd>January–July 2023</dd>
+            <dt>KT AIVLE School · AI Developer Track (3rd Cohort)</dt>
+            <dd><time datetime="2023-01">2023.01</time>–<time datetime="2023-07">2023.07</time></dd>
           </div>
           <div>
-            <dt><a href="#project-orin">Orin, KT AIVLE School Big Project</a></dt>
-            <dd>2023</dd>
+            <dt lang="ko">2023년 공공데이터 기반 청소년상담복지사업 국민 아이디어 공모전</dt>
+            <dd><time datetime="2023-04">2023.04</time>–<time datetime="2023-05">2023.05</time></dd>
           </div>
         </dl>
       </div>
