@@ -1,200 +1,226 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
-  <meta name="description" content="한양대학교 박지현의 연구 포트폴리오. 표현력 있는 음성합성, 운율 모델링, 자연어 지시를 통한 음성 제어를 연구합니다.">
+  <meta name="description" content="Ji-Hyun Park is a master's student at Hanyang University researching expressive text-to-speech, prosody, and diffusion language models.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="박지현 · Ji-Hyun Park">
-  <meta property="og:description" content="박지현의 음성합성 연구, 논문, 오디오 데모">
+  <meta property="og:title" content="Ji-Hyun Park">
+  <meta property="og:description" content="Research portfolio of Ji-Hyun Park, with work on expressive speech synthesis, prosody, and instruction-following voice cloning.">
   <meta property="og:url" content="https://jjhh0210.github.io/jihyun_portfolio/">
-  <title>박지현 · Ji-Hyun Park</title>
+  <title>Ji-Hyun Park</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="assets/styles.css?v=20261207">
-  <script src="assets/main.js?v=20261207" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=20261207-en">
+  <script src="assets/main.js?v=20261207-en" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">본문으로 바로가기</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <div class="page-width header-inner">
-      <a class="site-name" href="#home" lang="en">Ji-Hyun Park</a>
-      <nav class="site-nav" aria-label="주 메뉴" lang="en">
+      <a class="site-name" href="#home">Ji-Hyun Park</a>
+      <nav class="site-nav" aria-label="Main navigation">
         <a href="#home" aria-current="location">Home</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
+        <a href="#research">Research Experience</a>
+        <a href="#other-experiences">Other Experiences</a>
         <a href="#cv">CV</a>
       </nav>
     </div>
   </header>
 
   <main class="page-width" id="main" tabindex="-1">
-    <div id="top" aria-hidden="true"></div>
     <section class="page-section home" id="home" aria-labelledby="home-title">
+      <div id="top" aria-hidden="true"></div>
       <div class="intro">
-        <div>
-          <h1 id="home-title">박지현</h1>
-          <p class="romanized-name" lang="en">Ji-Hyun Park</p>
-          <p class="affiliation">한양대학교 인공지능학과 석사과정</p>
-          <div class="bio">
-            <p>저는 한양대학교에서 표현력 있는 음성합성을 연구하고 있습니다. 같은 문장도 어느 단어에 힘을 주고 어떤 감정으로 말하느냐에 따라 다르게 들린다는 점에 관심이 있습니다.</p>
-            <p>단어별 감정 강도를 조절하는 방법을 연구했고, 요즘은 참조 음성의 화자 특성을 유지하면서 자연어 지시로 말투를 바꾸는 방법을 살펴보고 있습니다.</p>
-          </div>
-          <a class="text-link" href="https://github.com/jjhh0210" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+        <h1 id="home-title">Ji-Hyun Park</h1>
+        <p class="affiliation">M.S. Student in Artificial Intelligence, Hanyang University</p>
+        <div class="bio">
+          <p>I study expressive speech synthesis at Hanyang University. I’m interested in how the same sentence can convey different intentions depending on which words we stress and how we say them.</p>
         </div>
-
-        <aside class="audio-feature" aria-labelledby="audio-feature-title">
-          <p class="feature-label" lang="en">Audio demo</p>
-          <h2 id="audio-feature-title" lang="en">EmoRes</h2>
-          <p>같은 문장에서 한 단어의 감정 강도를 바꾸면 어떻게 들릴까요?</p>
-          <a class="text-link" href="https://jjhh0210.github.io/EmoRes-tts-demo/#word">단어별 음성 예시 듣기 <span aria-hidden="true">↗</span></a>
-        </aside>
       </div>
 
       <div class="news" aria-labelledby="news-title">
-        <h2 id="news-title" lang="en">Latest News</h2>
+        <h2 id="news-title">Latest News</h2>
         <ul class="news-list">
           <li>
-            <time datetime="2026-10">2026.10</time>
-            <p>화자 정보가 운율 예측에 얼마나 도움이 되는지 살펴본 <a href="#paper-prosody">공동 연구</a>가 Findings of EMNLP 2026에 실렸습니다.</p>
+            <time datetime="2026-10">October 2026</time>
+            <p>Our <a href="#paper-prosody">study on speaker metadata and prosody prediction</a> appeared in Findings of EMNLP 2026.</p>
           </li>
           <li>
-            <time datetime="2026-09-30">2026.09.30</time>
-            <p>Interspeech 2026에서 <a href="#paper-erv">단어별 감정 강도 제어 연구</a>를 포스터로 발표했습니다.</p>
+            <time datetime="2026-09">September 2026</time>
+            <p>I presented a poster on <a href="#paper-erv">word-level emotion control in TTS</a> at Interspeech 2026.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <section class="page-section" id="publications" aria-labelledby="publications-title">
-      <h2 class="section-title" id="publications-title" lang="en">Publications</h2>
+    <section class="page-section" id="research" aria-labelledby="research-title">
+      <div id="publications" aria-hidden="true"></div>
+      <h2 class="section-title" id="research-title">Research Experience</h2>
+      <p class="research-intro">My research has focused on speech synthesis, especially expressive text-to-speech (TTS). I’m interested in diffusion language models for speech generation and in how speech synthesis models can respond to multiple conditions across modalities, such as natural-language instructions, reference speech, and visual context.</p>
 
-      <article class="entry paper" id="paper-erv" aria-labelledby="erv-title">
-        <p class="entry-meta" lang="en">Interspeech 2026 · First author</p>
-        <h3 id="erv-title" lang="en">Word-level Emotional Intensity Control in TTS via Emotion Residual Vectors</h3>
-        <p class="authors" lang="en"><strong>Ji-Hyun Park</strong>, Nam-Seok Song, Joon-Hyuk Chang</p>
-        <p>같은 화자가 읽은 중립·감정 발화의 단어별 차이로 Emotion Residual Vector를 만들었습니다. 합성할 때는 텍스트와 목표 감정에서 이 벡터를 예측해, 원하는 단어의 감정 강도를 연속적으로 조절합니다.</p>
-        <p class="entry-links">
-          <a class="text-link" href="https://www.isca-archive.org/interspeech_2026/park26i_interspeech.html" aria-label="ERV 논문 원문" lang="en">Paper <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="https://jjhh0210.github.io/EmoRes-tts-demo/" lang="en">Audio demo <span aria-hidden="true">↗</span></a>
-        </p>
-        <details class="paper-figure">
-          <summary>모델 구조 보기</summary>
-          <figure>
-            <a class="figure-link" href="assets/figures/erv-architecture.svg">
-              <img src="assets/figures/erv-architecture.svg" width="4137" height="1842" alt="ERV 추출, 예측, 합성 모델 주입 과정을 나타낸 구조도" loading="lazy">
-            </a>
-            <figcaption>Interspeech 2026, Figure 1. 그림을 선택하면 확대할 수 있습니다.</figcaption>
-          </figure>
-        </details>
-      </article>
+      <ul class="research-list">
+        <li>
+          <h3>Instruction-Following Voice Cloning with Diffusion Language Models</h3>
+          <p class="entry-meta">Ongoing</p>
+          <p>I use OmniVoice to study how to improve instruction following and voice cloning together. I examine how natural-language style instructions and reference speech influence the denoising process, with the goal of changing speaking style while preserving the speaker’s identity.</p>
+        </li>
 
-      <article class="entry paper" id="paper-prosody" aria-labelledby="prosody-title">
-        <p class="entry-meta" lang="en">Findings of EMNLP 2026 · Second author</p>
-        <h3 id="prosody-title" lang="en">Auditing Speaker-Level Metadata Utility in Text-Residual Prosody Prediction</h3>
-        <p class="authors" lang="en">Gaeun Kim, <strong>Jihyun Park</strong>, Sohee Jang, Joon-Hyuk Chang</p>
-        <p>억양과 모국어 정보가 운율 예측에 얼마나 도움이 되는지 화자 정체성의 영향을 통제해 비교했습니다. 저는 단어·음절 단위 운율 특징을 구성하고 RoBERTa 기반 계층적 예측 모델을 설계·구현했습니다.</p>
-        <p class="entry-links">
-          <a class="text-link" href="https://aclanthology.org/2026.findings-emnlp.2212/" aria-label="운율 예측 논문 원문" lang="en">Paper <span aria-hidden="true">↗</span></a>
-        </p>
-        <details class="paper-figure">
-          <summary>모델 구조 보기</summary>
-          <figure>
-            <a class="figure-link" href="assets/figures/prosody-architecture.svg">
-              <img src="assets/figures/prosody-architecture.svg" width="2072" height="1324" alt="RoBERTa 기반 운율 예측 모델과 음절 단위 표현을 구성하는 구조도" loading="lazy">
-            </a>
-            <figcaption>Findings of EMNLP 2026, Figure 1. 그림을 선택하면 확대할 수 있습니다.</figcaption>
-          </figure>
-        </details>
-      </article>
+        <li>
+          <h3>Context-Aware Conversational TTS with Emotion Residual Vectors</h3>
+          <p class="entry-meta">Ongoing</p>
+          <p>I’m exploring how prior dialogue can guide which parts of an utterance to emphasize and how to use Emotion Residual Vectors (ERVs) to express that emphasis in synthesized speech.</p>
+        </li>
 
-      <article class="entry paper" id="paper-svs" aria-labelledby="svs-title">
-        <p class="entry-meta" lang="en">KIICE Fall 2022 · Third author</p>
-        <h3 id="svs-title">딥러닝 기반 가창 음성합성 모델링</h3>
-        <p class="authors" lang="en">Minae Kim, Somin Kim, <strong>Jihyun Park</strong>, Gabin Heo, Yunjeong Choi</p>
-        <p>BEGAN-Sing의 L1 손실 가중치가 합성된 가창 음성에 미치는 영향을 비교했습니다. 손실함수 개선을 제안하고, 조건별 학습과 생성 결과 비교에 참여했습니다.</p>
-        <p class="entry-links">
-          <a class="text-link" href="https://domestic.thinkonweb.com/society/kiice/media?key=kiice%2Fconference%2F2022f.pdf#page=161" aria-label="가창 음성합성 논문 원문" lang="en">Paper <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11161482" lang="en">DBpia <span aria-hidden="true">↗</span></a>
-        </p>
-        <details class="paper-figure">
-          <summary>합성 결과 그림 보기</summary>
-          <figure>
-            <a class="figure-link" href="assets/figures/svs-results.svg">
-              <img src="assets/figures/svs-results.svg" width="1650" height="708" alt="서로 다른 학습 조건에서 생성한 가창 음성의 스펙트로그램과 파형" loading="lazy">
-            </a>
-            <figcaption>KIICE Fall 2022, Figure 4. 그림을 선택하면 확대할 수 있습니다.</figcaption>
-          </figure>
-        </details>
-      </article>
+        <li>
+          <h3>Hierarchical Prosody Prediction</h3>
+          <p>I studied how speaker metadata affects prosody prediction at the word and syllable levels.</p>
+          <ul class="publication-list" role="list">
+            <li class="publication-row">
+              <details class="publication-details" id="paper-prosody">
+                <summary>
+                  <span class="publication-title">Auditing Speaker-Level Metadata Utility in Text-Residual Prosody Prediction</span>
+                  <span class="entry-meta publication-meta">Findings of EMNLP 2026 · Second author</span>
+                </summary>
+                <div class="publication-body">
+                  <p class="authors">Gaeun Kim, <strong>Jihyun Park</strong>, Sohee Jang, Joon-Hyuk Chang</p>
+                  <p>We evaluated how much accent and native-language information help predict prosody after controlling for speaker identity. I developed word- and syllable-level prosodic features and designed and implemented a hierarchical RoBERTa-based predictor.</p>
+                  <figure>
+                    <a class="figure-link" href="assets/figures/prosody-architecture.svg">
+                      <img src="assets/figures/prosody-architecture.svg" width="2072" height="1324" alt="Architecture of the RoBERTa-based prosody predictor and construction of syllable-level representations" loading="lazy">
+                    </a>
+                    <figcaption>Findings of EMNLP 2026, Figure 1. Select the figure to enlarge it.</figcaption>
+                  </figure>
+                </div>
+              </details>
+              <div class="publication-links">
+                <a class="text-link" href="https://aclanthology.org/2026.findings-emnlp.2212/" aria-label="Read the hierarchical prosody prediction paper">Paper</a>
+              </div>
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <h3>Word-Level Emotion Control in Expressive TTS</h3>
+          <p>I developed a method for continuously adjusting the emotional intensity of individual words in synthesized speech.</p>
+          <ul class="publication-list" role="list">
+            <li class="publication-row">
+              <details class="publication-details" id="paper-erv">
+                <summary>
+                  <span class="publication-title">Word-level Emotional Intensity Control in TTS via Emotion Residual Vectors</span>
+                  <span class="entry-meta publication-meta">Interspeech 2026 · First author</span>
+                </summary>
+                <div class="publication-body">
+                  <p class="authors"><strong>Ji-Hyun Park</strong>, Nam-Seok Song, Joon-Hyuk Chang</p>
+                  <p>We derived word-level Emotion Residual Vectors from differences between matched neutral and emotional recordings of the same speaker. At synthesis time, the model predicts these vectors from the text and target emotion, allowing users to adjust the emotional intensity of selected words.</p>
+                  <figure>
+                    <a class="figure-link" href="assets/figures/erv-architecture.svg">
+                      <img src="assets/figures/erv-architecture.svg" width="4137" height="1842" alt="Architecture for extracting, predicting, and injecting Emotion Residual Vectors" loading="lazy">
+                    </a>
+                    <figcaption>Interspeech 2026, Figure 1. Select the figure to enlarge it.</figcaption>
+                  </figure>
+                </div>
+              </details>
+              <div class="publication-links">
+                <a class="text-link" href="https://jjhh0210.github.io/EmoRes-tts-demo/" aria-label="Listen to the word-level emotion control demo">Demo</a>
+                <a class="text-link" href="https://www.isca-archive.org/interspeech_2026/park26i_interspeech.html" aria-label="Read the word-level emotion control paper">Paper</a>
+              </div>
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          <h3>Korean Singing Voice Synthesis</h3>
+          <p>In my undergraduate capstone, I explored how to improve BEGAN-based Korean singing voice synthesis.</p>
+          <ul class="publication-list" role="list">
+            <li class="publication-row">
+              <details class="publication-details" id="paper-svs">
+                <summary>
+                  <span class="publication-title">Deep Learning based Singing Voice Synthesis Modeling</span>
+                  <span class="entry-meta publication-meta">KIICE Fall 2022 · Third author</span>
+                </summary>
+                <div class="publication-body">
+                  <p class="authors">Minae Kim, Somin Kim, <strong>Jihyun Park</strong>, Gabin Heo, Yunjeong Choi</p>
+                  <p>We studied how the weight of the L1 loss in BEGAN-Sing affects synthesized singing. I proposed a change to the loss function and helped train and compare models across settings.</p>
+                  <figure>
+                    <a class="figure-link" href="assets/figures/svs-results.svg">
+                      <img src="assets/figures/svs-results.svg" width="1650" height="708" alt="Spectrograms and waveforms of singing synthesized under three training settings" loading="lazy">
+                    </a>
+                    <figcaption>KIICE Fall 2022, Figure 4. Select the figure to enlarge it.</figcaption>
+                  </figure>
+                </div>
+              </details>
+              <div class="publication-links">
+                <a class="text-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11161482" aria-label="Read the singing voice synthesis paper">Paper</a>
+              </div>
+            </li>
+          </ul>
+        </li>
+      </ul>
     </section>
 
-    <section class="page-section" id="projects" aria-labelledby="projects-title">
-      <div id="research" aria-hidden="true"></div>
-      <h2 class="section-title" id="projects-title" lang="en">Projects</h2>
+    <section class="page-section" id="other-experiences" aria-labelledby="other-experiences-title">
+      <div id="projects" aria-hidden="true"></div>
+      <h2 class="section-title" id="other-experiences-title">Other Experiences</h2>
 
       <article class="entry">
-        <p class="entry-meta">진행 중</p>
-        <h3>자연어 지시를 따르는 음성합성</h3>
-        <p>참조 음성과 “속삭이듯 말해 줘” 같은 지시를 함께 줄 때, 화자의 목소리를 유지하면서 지시한 말투를 낼 수 있는지 살펴보고 있습니다. OmniVoice를 바탕으로 참조 음성과 지시가 생성 과정에서 어떤 영향을 주는지 실험하고 있습니다.</p>
-      </article>
-
-      <article class="entry">
-        <p class="entry-meta">진행 중</p>
-        <h3>대화 맥락을 반영한 음성합성</h3>
-        <p>같은 대사라도 앞선 대화에 따라 강조할 단어와 말투가 달라집니다. 대화 맥락을 음성합성에 반영해, 상황에 어울리는 운율을 만드는 방법을 연구하고 있습니다.</p>
+        <p class="entry-meta">Public Data Competition · 2023</p>
+        <h3>Youth Cyberbullying Risk Analysis</h3>
+        <p>I used public survey data to build a model for identifying youth at risk of engaging in cyberbullying. I used statistical analysis and SHAP to identify risk factors and propose prevention measures.</p>
       </article>
 
       <article class="entry" id="project-orin">
-        <p class="entry-meta" lang="en">KT AIVLE School · 2023</p>
-        <h3>오린 · AI 자기소개서 작성 서비스</h3>
-        <p>백엔드와 모델 서빙을 맡았습니다. 웹 요청 처리와 추론을 분리해 FastAPI로 연결하고, 3문단 기준 소제목 생성 시간을 18초에서 5초로 줄였습니다.</p>
-        <p class="entry-links"><a class="text-link" href="https://github.com/jjhh0210/Orin" lang="en">Code <span aria-hidden="true">↗</span></a></p>
+        <p class="entry-meta">KT AIVLE School Big Project · 2023</p>
+        <h3>Orin, an AI-Assisted Application Essay Service</h3>
+        <p>I handled backend development and model serving. I separated web request handling from model inference, connected them with FastAPI, and reduced heading generation time for a three-paragraph essay from 18 seconds to 5 seconds.</p>
       </article>
 
-      <article class="entry">
-        <p class="entry-meta">공공데이터 공모전 · 2023</p>
-        <h3>청소년 사이버폭력 실태 분석</h3>
-        <p>공공데이터로 청소년 사이버폭력 가해 위험 분류 모델을 만들고, 통계 분석과 SHAP을 바탕으로 예방에 활용할 수 있는 방안을 제안했습니다.</p>
-        <p class="entry-links"><a class="text-link" href="https://github.com/jjhh0210/YouAreNotAlone" lang="en">Code <span aria-hidden="true">↗</span></a></p>
+      <article class="entry" id="aivle-school">
+        <p class="entry-meta">January–July 2023</p>
+        <h3>KT AIVLE School</h3>
+        <p>I completed the third cohort’s 840-hour AI Developer Track, which covered building machine learning models and developing and deploying AI services.</p>
       </article>
     </section>
 
     <section class="page-section" id="cv" aria-labelledby="cv-title">
-      <h2 class="section-title" id="cv-title" lang="en">CV</h2>
+      <h2 class="section-title" id="cv-title">CV</h2>
       <div class="cv-group" id="education">
-        <h3 lang="en">Education</h3>
+        <h3>Education</h3>
         <dl class="cv-list">
           <div>
-            <dt>한양대학교 인공지능학과 석사과정</dt>
-            <dd>2025.03–2027.02 졸업 예정</dd>
+            <dt>M.S. in Artificial Intelligence, Hanyang University</dt>
+            <dd>March 2025 – February 2027 (expected)</dd>
           </div>
           <div>
-            <dt>이화여자대학교 컴퓨터공학과 학사</dt>
-            <dd>2017.03–2022.02</dd>
+            <dt>B.S. in Computer Science and Engineering, Ewha Womans University</dt>
+            <dd>March 2017 – February 2022</dd>
           </div>
         </dl>
       </div>
 
       <div class="cv-group" id="experience">
-        <h3 lang="en">Experience</h3>
+        <h3>Experience</h3>
         <dl class="cv-list">
           <div>
-            <dt>KT AIVLE School 3기 AI 개발자 트랙 · <a href="#project-orin">오린</a></dt>
-            <dd>2023.01–2023.07</dd>
+            <dt><a href="#aivle-school">KT AIVLE School, AI Developer Track</a></dt>
+            <dd>January–July 2023</dd>
+          </div>
+          <div>
+            <dt><a href="#project-orin">Orin, KT AIVLE School Big Project</a></dt>
+            <dd>2023</dd>
           </div>
         </dl>
       </div>
 
       <div class="cv-group">
-        <h3 lang="en">Awards</h3>
+        <h3>Awards</h3>
         <dl class="cv-list">
           <div>
-            <dt>KT AIVLE School Big Project Excellence상</dt>
+            <dt>KT AIVLE School Big Project Excellence Award</dt>
             <dd>2023</dd>
           </div>
           <div>
-            <dt>공공데이터 기반 청소년상담복지사업 국민 아이디어 공모전 대상<br>여성가족부 장관상</dt>
+            <dt>Grand Prize, Public Data Ideas Competition for Youth Counseling and Welfare<br>Minister of Gender Equality and Family Award</dt>
             <dd>2023</dd>
           </div>
         </dl>
@@ -204,16 +230,16 @@
 
   <dialog class="figure-dialog" aria-labelledby="figure-dialog-title">
     <div class="dialog-heading">
-      <h2 id="figure-dialog-title">논문 그림</h2>
-      <button type="button" class="dialog-close">닫기</button>
+      <h2 id="figure-dialog-title">Paper figure</h2>
+      <button type="button" class="dialog-close">Close</button>
     </div>
     <div class="figure-viewport"></div>
-    <p class="dialog-hint">그림이 화면보다 넓으면 좌우로 스크롤할 수 있습니다.</p>
+    <p class="dialog-hint">Scroll horizontally if the figure is wider than your screen.</p>
   </dialog>
 
   <footer class="page-width site-footer">
-    <span lang="en">Ji-Hyun Park</span>
-    <a href="#home">맨 위로 <span aria-hidden="true">↑</span></a>
+    <span>Ji-Hyun Park</span>
+    <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
 </body>
 </html>
