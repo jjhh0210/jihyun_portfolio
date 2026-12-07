@@ -1,59 +1,70 @@
-document.documentElement.classList.add('js-enabled');
+const header = document.querySelector('.site-header');
+const navLinks = [...document.querySelectorAll('.site-nav a')];
+const sections = navLinks.map(link => document.getElementById(link.hash.slice(1)));
+let scrollFrame = 0;
 
-const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('#site-nav');
+function updateCurrentSection() {
+  scrollFrame = 0;
+  const marker = header.getBoundingClientRect().bottom + 40;
+  const atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  let activeIndex = sections.findLastIndex(section => section.getBoundingClientRect().top <= marker);
 
-function closeMenu() {
-  menuButton.setAttribute('aria-expanded', 'false');
-  menuButton.setAttribute('aria-label', '메뉴 열기');
-  navigation.classList.remove('is-open');
-}
-
-menuButton.addEventListener('click', () => {
-  const expanded = menuButton.getAttribute('aria-expanded') !== 'true';
-  menuButton.setAttribute('aria-expanded', String(expanded));
-  menuButton.setAttribute('aria-label', expanded ? '메뉴 닫기' : '메뉴 열기');
-  navigation.classList.toggle('is-open', expanded);
-});
-
-navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
-    closeMenu();
-    menuButton.focus();
+  if (atPageEnd) {
+    activeIndex = sections.length - 1;
   }
-});
-window.matchMedia('(min-width: 641px)').addEventListener('change', event => {
-  if (event.matches) closeMenu();
-});
 
-if ('IntersectionObserver' in window) {
-  const links = [...navigation.querySelectorAll('a')];
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      links.forEach(link => {
-        if (link.hash === `#${entry.target.id}`) link.setAttribute('aria-current', 'location');
-        else link.removeAttribute('aria-current');
-      });
-    });
-  }, { rootMargin: '-10% 0px -60% 0px', threshold: 0 });
-  document.querySelectorAll('main section[id]:not(#top)').forEach(section => observer.observe(section));
+  navLinks.forEach((link, index) => {
+    if (index === Math.max(0, activeIndex)) {
+      link.setAttribute('aria-current', 'location');
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  });
 }
+
+function scheduleCurrentSection() {
+  if (!scrollFrame) {
+    scrollFrame = requestAnimationFrame(updateCurrentSection);
+  }
+}
+
+function measureHeader() {
+  document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+  scheduleCurrentSection();
+}
+
+window.addEventListener('scroll', scheduleCurrentSection, { passive: true });
+window.addEventListener('resize', measureHeader);
+window.addEventListener('pageshow', measureHeader);
+measureHeader();
 
 const figureDialog = document.querySelector('.figure-dialog');
-const dialogImage = figureDialog.querySelector('.dialog-image');
-document.querySelectorAll('.figure-button').forEach(button => {
-  button.addEventListener('click', () => {
-    const image = button.querySelector('img');
-    dialogImage.src = image.src;
-    dialogImage.alt = image.alt;
-    figureDialog.showModal();
+const dialogClose = figureDialog.querySelector('.dialog-close');
+
+if (typeof figureDialog.showModal === 'function') {
+  const dialogImage = document.createElement('img');
+  dialogImage.className = 'dialog-image';
+  figureDialog.querySelector('.figure-viewport').append(dialogImage);
+
+  document.querySelectorAll('.figure-link').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      event.preventDefault();
+      dialogImage.src = link.href;
+      dialogImage.alt = link.querySelector('img').alt;
+      figureDialog.showModal();
+    });
   });
-});
-figureDialog.querySelector('.dialog-close').addEventListener('click', () => figureDialog.close());
-figureDialog.addEventListener('click', event => {
-  if (event.target !== figureDialog) return;
-  const bounds = figureDialog.getBoundingClientRect();
-  if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) figureDialog.close();
-});
+
+  dialogClose.addEventListener('click', () => figureDialog.close());
+  figureDialog.addEventListener('click', event => {
+    if (event.target !== figureDialog) return;
+
+    const bounds = figureDialog.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right ||
+        event.clientY < bounds.top || event.clientY > bounds.bottom) {
+      figureDialog.close();
+    }
+  });
+}

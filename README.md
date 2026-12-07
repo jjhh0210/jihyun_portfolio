@@ -1,54 +1,24 @@
-# 박지현
+# 박지현 · Ji-Hyun Park
 
-**Speech synthesis, prosody, and generative models.**
+[Research portfolio](https://jjhh0210.github.io/jihyun_portfolio/)
 
-## [View the research portfolio →](https://jjhh0210.github.io/jihyun_portfolio/)
+한양대학교 인공지능학과 석사과정. 음성합성, 운율 모델링, 자연어 지시를 통한 음성 제어를 연구합니다.
 
-### Education
+## Publications
 
-- 한양대학교 인공지능학과 석사과정, 2025.03–2027.02 졸업 예정
-- 이화여자대학교 컴퓨터공학과 학사, 2017.03–2022.02
+- **Word-level Emotional Intensity Control in TTS via Emotion Residual Vectors** · Interspeech 2026. [Paper](https://www.isca-archive.org/interspeech_2026/park26i_interspeech.html) · [Audio demo](https://jjhh0210.github.io/EmoRes-tts-demo/)
+- **Auditing Speaker-Level Metadata Utility in Text-Residual Prosody Prediction** · Findings of EMNLP 2026. [Paper](https://aclanthology.org/2026.findings-emnlp.2212/)
+- **딥러닝 기반 가창 음성합성 모델링** · KIICE Fall 2022. [Paper](https://domestic.thinkonweb.com/society/kiice/media?key=kiice%2Fconference%2F2022f.pdf#page=161) · [DBpia](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11161482)
 
-### Selected publications
+## Site maintenance
 
-**Word-level Emotional Intensity Control in TTS via Emotion Residual Vectors**<br>
-Ji-Hyun Park, Nam-Seok Song, Joon-Hyuk Chang<br>
-Interspeech 2026 / First author / Poster presentation<br>
-[Paper](https://www.isca-archive.org/interspeech_2026/park26i_interspeech.html) | [Audio demo](https://jjhh0210.github.io/EmoRes-tts-demo/)
+GitHub Pages에서 main 브랜치의 루트를 배포합니다. 별도 빌드가 필요하지 않습니다.
 
-**Auditing Speaker-Level Metadata Utility in Text-Residual Prosody Prediction**<br>
-Gaeun Kim, Jihyun Park, Sohee Jang, Joon-Hyuk Chang<br>
-Findings of EMNLP 2026 / Second author / Accepted
-
-**Deep Learning based Singing Voice Synthesis Modeling**<br>
-Minae Kim, Somin Kim, Jihyun Park, Gabin Heo, Yunjeong Choi<br>
-KIICE Fall 2022 / Third author / Oral presentation
-
-### Other experience
-
-- KT AIVLE School 3기 AI 개발자 트랙, 840시간. AI 자기소개서 서비스 ‘오린’ 백엔드 및 모델 서빙. Big Project Excellence상.
-- 2023년 공공데이터 기반 청소년상담복지사업 국민 아이디어 공모전 대상(여성가족부 장관상).
-
----
-
-<details>
-<summary>사이트 수정 안내</summary>
-
-별도의 설치나 빌드가 필요 없는 HTML, CSS, JavaScript 사이트입니다. GitHub Pages에서 `main` 브랜치의 루트를 배포합니다.
-
-| 수정 대상 | 파일 |
+| 파일 | 내용 |
 | --- | --- |
-| 소개, 학력, 논문, 경험 | `index.html` |
-| 색상, 글꼴, 화면 구성 | `assets/styles.css` |
-| 모바일 메뉴와 현재 섹션 표시 | `assets/main.js` |
-| ERV 논문 그림 | `assets/figures/erv-architecture.svg` |
-| EMNLP 논문 그림 | `assets/figures/prosody-architecture.svg` |
-| SVS 논문 그림 | `assets/figures/svs-results.svg` |
+| index.html | Home, Latest News, Publications, Projects, CV |
+| assets/styles.css | 사이트 레이아웃 및 반응형 스타일 |
+| assets/main.js | 현재 섹션 표시 및 논문 그림 확대 |
+| [assets/figures/README.md](assets/figures/README.md) | 논문 그림의 출처 |
 
-논문 PDF에서 추출한 원본 그림을 사용합니다. Interspeech와 EMNLP는 모델 구조도이며, 구조도가 없는 SVS 논문은 생성 결과 비교 그림을 표시합니다. 그림을 클릭하면 확대할 수 있습니다. 출처와 추출 범위는 `assets/figures/README.md`에 기록했습니다.
-
-논문 원문이 새로 공개되면 해당 논문의 `paper-links` 영역에 링크를 추가하면 됩니다. EMNLP는 공개 주소가 확인되지 않아 원문 링크를 만들지 않았습니다.
-
-로컬 미리보기: 이 저장소에서 `python3 -m http.server 8000`을 실행한 뒤 `http://localhost:8000`에 접속합니다.
-
-</details>
+로컬에서 보려면 저장소 루트에서 `python3 -m http.server 8000`을 실행한 뒤 http://localhost:8000/에 접속합니다.
